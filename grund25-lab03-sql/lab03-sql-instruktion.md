@@ -255,6 +255,8 @@ Connection string står på en rad, till skillnad från labbinstruktionen. Den b
 
 I SQL Server Object Explorer: högerklicka på **UserDatabase → Properties**, fältet **Connection string**. Där står den i formen `Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=UserDatabase;...`. `Data Source` betyder samma sak som `Server`, och `Initial Catalog` samma sak som `Database`. Servernamnet ska stämma med `Server=` i koden.
 
+![Connection string i UserDatabase → Propertiesr](img/steg34.png)
+
 ### 3.5 Bygg projektet
 
 ```cmd
