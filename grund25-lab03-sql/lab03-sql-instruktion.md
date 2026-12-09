@@ -1,3 +1,5 @@
+[HEM](https://github.com/WEBD26JON/TUC-Sweden/blob/main/README.md)
+
 # Lab 3 – SQL och Entity Framework Core (.NET 10): steg för steg
 
 Den här instruktionen följer laborationen *Laboration SQL och Entity Framework Core (.NET 10)* och visar varje steg med kommandon och skärmdumpar. NuGet-paketen installeras via terminalen, databasen skapas i Visual Studio 2026 och koden skrivs i separata filer.
