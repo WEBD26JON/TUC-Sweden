@@ -1,9 +1,11 @@
 ## Webbutvecklare 2026 > Kurser
 
-Länk: https://tucsweden.learnpoint.se/GroupForms/Groups.aspx
-eller : https://tucsweden.learnpoint.se/GroupForms/Group_CoursesPlan.aspx?Id=32022
+Länkar: 
+- https://www.tucsweden.se/utbildning/program/webbutvecklare-distans-jonkoping/
+- https://tucsweden.learnpoint.se/GroupForms/Groups.aspx
+- https://tucsweden.learnpoint.se/GroupForms/Group_CoursesPlan.aspx?Id=32022
 
-### Grupper
+### Kurser
 
 | Grupp	| Kod	| Kategori	| Start	| Slut| Poäng |
 | ---   |  ---  | ---       | ---   | --- | --- |
