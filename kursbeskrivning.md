@@ -9,7 +9,7 @@ Länkar:
 
 | Grupp	| Kod	| Kategori	| Start	| Slut| Poäng | Status |
 | ---   |  ---  | ---       | ---   | --- | --- | --- |
-|Webbutvecklare 2026|WEBD26JON|	Klass|2026-08-24|2028-04-28| 400 YH |OK|
+|Webbutvecklare 2026|WEBD26JON|	Klass|2026-08-24|2028-04-28| 400 YH |---|
 |Kommunikation|	WEBD26JON_KOM15|Kurs|2026-08-24|2026-09-11| 15 YH |OK|
 |HTML och CSS med agila utvecklingsmetoder|	WEBD26JON_HTML40|Kurs|2026-09-14|2026-11-06| 40 YH |---|
 |**Grundläggande programmering**|WEBD26JON_GRU25|Kurs|2026-11-09|2026-12-11| 25 YH |---|
