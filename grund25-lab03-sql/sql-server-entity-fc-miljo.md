@@ -1,3 +1,6 @@
+[HEM](https://github.com/WEBD26JON/TUC-Sweden/blob/main/README.md)
+
+
 # SQL Server och Entity Framework Core – Utvecklingsmiljö - Notepad++ , sqlcmd osv
 
 ## 1. Syfte
