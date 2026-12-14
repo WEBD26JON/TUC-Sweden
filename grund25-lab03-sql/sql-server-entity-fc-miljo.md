@@ -1,4 +1,4 @@
-# SQL Server och Entity Framework Core – Utvecklingsmiljö
+# SQL Server och Entity Framework Core – Utvecklingsmiljö - Notepad++ , sqlcmd osv
 
 ## 1. Syfte
 
